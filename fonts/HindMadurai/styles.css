@@ -1,0 +1,10 @@
+@font-face {
+  font-family: 'HindMadurai-Light';
+  src: url(./HindMadurai-Light.eot);
+  src: url(./HindMadurai-Light.eot?#iefix) format('embedded-opentype'),
+       url(./HindMadurai-Light.otf) format('otf'),
+       url(./HindMadurai-Light.svg#HindMadurai-Light) format('svg'),
+       url(./HindMadurai-Light.ttf) format('truetype'),
+       url(./HindMadurai-Light.woff) format('woff'),
+       url(./HindMadurai-Light.woff2) format('woff2');
+}
