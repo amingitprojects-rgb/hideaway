@@ -1,6 +1,8 @@
 // ===== In Thr Name Of God =====
 
 
+
+
 function animateSequence() {
     var a = document.getElementsByClassName('sequence');
     for (var i = 0; i < a.length; i++) {
